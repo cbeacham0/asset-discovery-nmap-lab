@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Mon Jul  6 23:39:04 2026 as: /usr/lib/nmap/nmap -sn -oN scans/ping-sweep.txt 10.10.10.0/24
+Nmap scan report for 10.10.10.4
+Host is up (0.00017s latency).
+MAC Address: 00:0C:29:F1:F1:E0 (VMware)
+Nmap scan report for 10.10.10.6
+Host is up (0.00012s latency).
+MAC Address: 00:0C:29:FA:DD:2A (VMware)
+Nmap scan report for kali (10.10.10.5)
+Host is up.
+# Nmap done at Mon Jul  6 23:39:07 2026 -- 256 IP addresses (3 hosts up) scanned in 3.01 seconds

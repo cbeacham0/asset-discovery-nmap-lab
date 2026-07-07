@@ -1,0 +1,29 @@
+Asset Discovery & Network Enumeration - Full Scan Summary
+
+Lab Environment:
+- Scanner: Kali Linux
+- Windows Target: 10.10.10.4
+- Linux Target: 10.10.10.6
+- Lab Network: 10.10.10.0/24
+
+Summary:
+This lab focused on identifying live hosts, open ports, and exposed services within a controlled virtual lab environment.
+
+Commands Executed:
+1. Host Discovery:
+   sudo nmap -sn 10.10.10.0/24 -oN scans/ping-sweep.txt
+
+2. Windows Service Enumeration:
+   sudo nmap -sS -sV -O -Pn 10.10.10.4 -oN scans/windows-service-scan.txt
+
+3. Linux Service Enumeration:
+   sudo nmap -sS -sV -O -Pn 10.10.10.6 -oN scans/linux-service-scan.txt
+
+Key Observations:
+- Live hosts were identified on the lab subnet.
+- Windows services such as SMB, RPC, NetBIOS, or RDP may appear depending on system configuration.
+- Linux services such as SSH, HTTP, FTP, Telnet, MySQL, or SMB may appear depending on the target.
+- Results from this lab provide a baseline for future vulnerability scanning.
+
+Next Step:
+The next phase of this portfolio will use Nessus to perform vulnerability scanning and compare unauthenticated vs authenticated scan results.
